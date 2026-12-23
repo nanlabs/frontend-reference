@@ -20,11 +20,11 @@
     "expo-status-bar": "~58.0.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-native": "0.88.1",
-    "react-native-gesture-handler": "~3.4.0",
+    "react-native": "0.89.1",
+    "react-native-gesture-handler": "~3.5.1",
     "react-native-safe-area-context": "~5.11.0",
-    "react-native-screens": "~4.30.0",
-    "react-native-web": "~0.21.2"
+    "react-native-screens": "~4.31.0",
+    "react-native-web": "~0.22.0"
   },
   "devDependencies": {
     "@babel/core": "^8.0.7",
